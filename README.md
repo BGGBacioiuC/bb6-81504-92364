@@ -9,7 +9,7 @@ Both machines run forever from the all-zero tape in state A. These are two separ
 
 **Verification status**
 
-Both non-halting proofs and the audit passed a clean build with Coq 8.20.1. The separate `coqchk` pass is in progress.
+Both blank-tape proofs passed a clean build with Coq 8.20.1. A separate local `coqchk` replay passed all [32 sections](verification/replay.csv), their dependencies, the joined proofs and the statement audit. [Verification details and logs](verification/README.md) include a negative test that changes one bit in the last section.
 
 [BusyCoq PR #167](https://github.com/ccz181078/busycoq/pull/167) · [Identifier checks](verification/identifiers.md) · [Final Rocq theorems](proof/BB6Pair.v) · [Proof explained](ARGUMENT.md) · [Independent statement audit](audit/PairAudit.v) · [Verification record](verification/README.md)
 

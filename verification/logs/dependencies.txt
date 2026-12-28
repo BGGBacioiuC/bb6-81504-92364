@@ -1,0 +1,54 @@
+BB6PairEnds
+Mon Dec 28 10:09:36 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+262b73e0456d0e4ff1563ef64ce510dfb0fc4aca6670389c39902e23b9f19776  BB6PairSound.vo
+1acfd04249cce6e7d62c8a719002acfab0004aded2fc95ecb45b2890197bb60e  BB6PairEnds.vo
+real 28.71
+user 18.03
+sys 0.27
+           218497024  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               20423  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 702  voluntary context switches
+               17487  involuntary context switches
+        203612386166  instructions retired
+         53097779354  cycles elapsed
+           227164760  peak memory footprint
+PASS
+
+Enumerate62Proof
+Mon Dec 28 10:17:42 UTC 2026
+8e1d6f7411cc54bee38be538d799121c31238c2f7ef271bce19931f3cc9d3d77  Enumerate62Proof.vo
+real 69.50
+user 35.19
+sys 1.06
+           270417920  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              125793  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 486  voluntary context switches
+               74737  involuntary context switches
+        358490333979  instructions retired
+        104328434478  cycles elapsed
+           274137712  peak memory footprint
+8e1d6f7411cc54bee38be538d799121c31238c2f7ef271bce19931f3cc9d3d77  Enumerate62Proof.vo
+Mon Dec 28 10:18:51 UTC 2026
+PASS

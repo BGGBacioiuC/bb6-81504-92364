@@ -1,0 +1,74 @@
+coqchk -silent -bytecode-compiler yes -Q . BusyCoq -norec BusyCoq.BB6Pair
+Mon Dec 28 11:28:40 UTC 2026
+real 0.41
+user 0.35
+sys 0.05
+           174702592  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10812  page reclaims
+                 265  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  15  voluntary context switches
+                 162  involuntary context switches
+          4293349506  instructions retired
+          1250721555  cycles elapsed
+           171721232  peak memory footprint
+Mon Dec 28 11:28:40 UTC 2026
+PASS
+
+coqchk -silent -bytecode-compiler yes -Q . BusyCoq -norec BusyCoq.PairAudit
+Mon Dec 28 11:28:40 UTC 2026
+real 0.27
+user 0.22
+sys 0.04
+           148258816  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                9328  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  30  involuntary context switches
+          2557524721  instructions retired
+           843524342  cycles elapsed
+           145261072  peak memory footprint
+Mon Dec 28 11:28:41 UTC 2026
+PASS
+
+coqchk -silent -bytecode-compiler yes -Q . BusyCoq -norec BusyCoq.PairRoots
+Mon Dec 28 11:28:41 UTC 2026
+real 0.55
+user 0.48
+sys 0.05
+           198721536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               12408  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  48  voluntary context switches
+                  31  involuntary context switches
+          5382892065  instructions retired
+          1652177005  cycles elapsed
+           195740176  peak memory footprint
+Mon Dec 28 11:28:41 UTC 2026
+PASS

@@ -1,0 +1,1055 @@
+BB6PairTrace01
+Mon Dec 28 09:46:20 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+cc6daab4edfec4be12e57341b2e61984e1341f6bef83e5276678204acc075edf  BB6PairTrace01.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 816.06
+user 599.39
+sys 5.10
+           347586560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              745127  page reclaims
+                 145  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  94  voluntary context switches
+              401338  involuntary context switches
+       4506507385891  instructions retired
+       1745830337011  cycles elapsed
+           354484896  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+cc6daab4edfec4be12e57341b2e61984e1341f6bef83e5276678204acc075edf  BB6PairTrace01.vo
+Mon Dec 28 09:59:56 UTC 2026
+PASS
+
+BB6PairTrace02
+Mon Dec 28 09:46:21 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+96282d12678b10043671f0b7afc226dc2d5d8f5bfb462f7ec7698649a09f31d8  BB6PairTrace02.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 820.11
+user 601.90
+sys 5.05
+           348160000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              723735  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              402420  involuntary context switches
+       4504819008831  instructions retired
+       1752427265289  cycles elapsed
+           354960032  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+96282d12678b10043671f0b7afc226dc2d5d8f5bfb462f7ec7698649a09f31d8  BB6PairTrace02.vo
+Mon Dec 28 10:00:01 UTC 2026
+PASS
+
+BB6PairTrace03
+Mon Dec 28 09:46:21 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+8d9a7e971c458f190feaaa2f2be332d54b8aa3fb18781db7a2f731dac0e85ba1  BB6PairTrace03.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 805.19
+user 593.14
+sys 5.04
+           370851840  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              785497  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              388990  involuntary context switches
+       4505888941435  instructions retired
+       1728806211065  cycles elapsed
+           400442040  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+8d9a7e971c458f190feaaa2f2be332d54b8aa3fb18781db7a2f731dac0e85ba1  BB6PairTrace03.vo
+Mon Dec 28 09:59:46 UTC 2026
+PASS
+
+BB6PairTrace04
+Mon Dec 28 09:49:00 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+943e324974e76a059984d76e3337171b67a7f21ac1b5430653b62d0bf944b2ca  BB6PairTrace04.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 859.02
+user 597.20
+sys 5.17
+           355352576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              749602  page reclaims
+                 266  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  34  voluntary context switches
+              422468  involuntary context switches
+       4506810728977  instructions retired
+       1738931844775  cycles elapsed
+           361710264  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+943e324974e76a059984d76e3337171b67a7f21ac1b5430653b62d0bf944b2ca  BB6PairTrace04.vo
+Mon Dec 28 10:03:19 UTC 2026
+PASS
+
+BB6PairTrace05
+Mon Dec 28 09:59:56 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+db3ea816778a99905be84834833d4cc718b4693183ff2d531a20457499bf6523  BB6PairTrace05.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 902.88
+user 608.61
+sys 6.14
+           347045888  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              726237  page reclaims
+                 273  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 251  voluntary context switches
+              564556  involuntary context switches
+       4507709851920  instructions retired
+       1774501035655  cycles elapsed
+           354157216  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+db3ea816778a99905be84834833d4cc718b4693183ff2d531a20457499bf6523  BB6PairTrace05.vo
+Mon Dec 28 10:14:59 UTC 2026
+PASS
+
+BB6PairTrace06
+Mon Dec 28 10:00:01 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+91a88a9b19709b1a87048e3d31a68f311144531f65de5b332787a2e8dec41050  BB6PairTrace06.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 907.21
+user 611.33
+sys 6.25
+           348717056  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              749325  page reclaims
+                 135  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              567356  involuntary context switches
+       4508052484085  instructions retired
+       1782333283892  cycles elapsed
+           354714296  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+91a88a9b19709b1a87048e3d31a68f311144531f65de5b332787a2e8dec41050  BB6PairTrace06.vo
+Mon Dec 28 10:15:08 UTC 2026
+PASS
+
+BB6PairTrace07
+Mon Dec 28 09:59:46 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+56ecc2a5c33025ad7831eb28d81478764776c813709908c01f89cb001cbe48cc  BB6PairTrace07.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 897.66
+user 606.97
+sys 6.04
+           346537984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              711607  page reclaims
+                 320  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 712  voluntary context switches
+              545328  involuntary context switches
+       4507612682129  instructions retired
+       1771208032610  cycles elapsed
+           352748192  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+56ecc2a5c33025ad7831eb28d81478764776c813709908c01f89cb001cbe48cc  BB6PairTrace07.vo
+Mon Dec 28 10:14:44 UTC 2026
+PASS
+
+BB6PairTrace08
+Mon Dec 28 10:03:19 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+673f0faea82d64546df380fdb22957c771fd86c5e650022ff4de32e03b8c4cb8  BB6PairTrace08.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 946.36
+user 614.39
+sys 7.56
+           352043008  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              962148  page reclaims
+                 274  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 944  voluntary context switches
+              703531  involuntary context switches
+       4511080088129  instructions retired
+       1791783054958  cycles elapsed
+           355926688  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+673f0faea82d64546df380fdb22957c771fd86c5e650022ff4de32e03b8c4cb8  BB6PairTrace08.vo
+Mon Dec 28 10:19:05 UTC 2026
+PASS
+
+BB6PairTrace09
+Mon Dec 28 10:14:59 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+ba1463b18218c9d9a178d3de1d317f4016f1f1592388ba774e5de3e9d796715b  BB6PairTrace09.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 857.43
+user 629.15
+sys 8.22
+           395034624  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              965740  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 465  voluntary context switches
+              854705  involuntary context switches
+       4512880228622  instructions retired
+       1829556177180  cycles elapsed
+           400786104  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+ba1463b18218c9d9a178d3de1d317f4016f1f1592388ba774e5de3e9d796715b  BB6PairTrace09.vo
+Mon Dec 28 10:29:17 UTC 2026
+PASS
+
+BB6PairTrace10
+Mon Dec 28 10:15:08 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+20c44023359994c24f113174c2da7df218b6e7e89ac70fcaa8aa7916ad91e0eb  BB6PairTrace10.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 855.75
+user 630.23
+sys 8.09
+           350142464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              939585  page reclaims
+                 135  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 389  voluntary context switches
+              847509  involuntary context switches
+       4510622241361  instructions retired
+       1832798565701  cycles elapsed
+           357286560  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+20c44023359994c24f113174c2da7df218b6e7e89ac70fcaa8aa7916ad91e0eb  BB6PairTrace10.vo
+Mon Dec 28 10:29:24 UTC 2026
+PASS
+
+BB6PairTrace11
+Mon Dec 28 10:14:44 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+b56229c384818d89124b99e7919703e5cee05b9bd0edcbd0504124723ac67949  BB6PairTrace11.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 863.32
+user 630.55
+sys 8.19
+           347996160  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              949352  page reclaims
+                 346  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 301  voluntary context switches
+              856738  involuntary context switches
+       4513165894633  instructions retired
+       1834919484189  cycles elapsed
+           356909728  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+b56229c384818d89124b99e7919703e5cee05b9bd0edcbd0504124723ac67949  BB6PairTrace11.vo
+Mon Dec 28 10:29:08 UTC 2026
+PASS
+
+BB6PairTrace12
+Mon Dec 28 10:19:05 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+5e941b813c03692ce2c6362a74ffc10f601a93bb7f88c9bf60d98e39a14a1116  BB6PairTrace12.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 773.72
+user 625.43
+sys 6.68
+           346734592  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              705910  page reclaims
+                 267  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 465  voluntary context switches
+              725131  involuntary context switches
+       4509146850982  instructions retired
+       1813989314534  cycles elapsed
+           352207496  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+5e941b813c03692ce2c6362a74ffc10f601a93bb7f88c9bf60d98e39a14a1116  BB6PairTrace12.vo
+Mon Dec 28 10:31:59 UTC 2026
+PASS
+
+BB6PairTrace13
+Mon Dec 28 10:29:17 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+5492413769dd49dcadedb56b808cdb28182df41928e3fb07800875c1de75faf4  BB6PairTrace13.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 696.47
+user 613.24
+sys 3.20
+           356843520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              144388  page reclaims
+                 264  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 137  voluntary context switches
+              367942  involuntary context switches
+       4501085489565  instructions retired
+       1746542989020  cycles elapsed
+           363053752  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+5492413769dd49dcadedb56b808cdb28182df41928e3fb07800875c1de75faf4  BB6PairTrace13.vo
+Mon Dec 28 10:40:53 UTC 2026
+PASS
+
+BB6PairTrace14
+Mon Dec 28 10:29:24 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+9c0a9c3c3c0e82abee3d4db6da3a86b165a5e5101fa7974b2272edfdc26ca67a  BB6PairTrace14.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 690.70
+user 609.96
+sys 3.15
+           354959360  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              155986  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  90  voluntary context switches
+              356913  involuntary context switches
+       4498654114168  instructions retired
+       1738814908204  cycles elapsed
+           362267296  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+9c0a9c3c3c0e82abee3d4db6da3a86b165a5e5101fa7974b2272edfdc26ca67a  BB6PairTrace14.vo
+Mon Dec 28 10:40:55 UTC 2026
+PASS
+
+BB6PairTrace15
+Mon Dec 28 10:29:08 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+c501b2ce8168cfec5d04a543fea51ac1f1ae58c92969634f43d3800a0d561cbb  BB6PairTrace15.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 697.75
+user 615.03
+sys 3.20
+           348897280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              144251  page reclaims
+                 266  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 708  voluntary context switches
+              366865  involuntary context switches
+       4498683909337  instructions retired
+       1754070231817  cycles elapsed
+           356221600  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+c501b2ce8168cfec5d04a543fea51ac1f1ae58c92969634f43d3800a0d561cbb  BB6PairTrace15.vo
+Mon Dec 28 10:40:45 UTC 2026
+PASS
+
+BB6PairTrace16
+Mon Dec 28 10:31:59 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+8c00f75265f646663f197204126e961ebf69b8e0d39ccbabfdd3091606b5c1ab  BB6PairTrace16.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 686.99
+user 612.59
+sys 3.09
+           396771328  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              145569  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 713  voluntary context switches
+              347697  involuntary context switches
+       4500241657315  instructions retired
+       1744185973764  cycles elapsed
+           403833552  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+8c00f75265f646663f197204126e961ebf69b8e0d39ccbabfdd3091606b5c1ab  BB6PairTrace16.vo
+Mon Dec 28 10:43:26 UTC 2026
+PASS
+
+BB6PairTrace17
+Mon Dec 28 10:40:53 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+6691b4bfb9a0bc64c01cae73dfe38679ea7f84af52c99e24adbd5a8bf70ae84e  BB6PairTrace17.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 676.02
+user 607.22
+sys 3.79
+           350470144  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              222167  page reclaims
+                 266  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+              453351  involuntary context switches
+       4503461679636  instructions retired
+       1763436538936  cycles elapsed
+           357778080  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+6691b4bfb9a0bc64c01cae73dfe38679ea7f84af52c99e24adbd5a8bf70ae84e  BB6PairTrace17.vo
+Mon Dec 28 10:52:09 UTC 2026
+PASS
+
+BB6PairTrace18
+Mon Dec 28 10:40:55 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+5a8cf0e42e6bbdb3a192c7a47c8c6e5aebd301a20c39018e7cfe1d3313aa8e13  BB6PairTrace18.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 671.24
+user 603.27
+sys 3.67
+           349569024  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              194492  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              448708  involuntary context switches
+       4501322699749  instructions retired
+       1751511681523  cycles elapsed
+           356123320  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+5a8cf0e42e6bbdb3a192c7a47c8c6e5aebd301a20c39018e7cfe1d3313aa8e13  BB6PairTrace18.vo
+Mon Dec 28 10:52:06 UTC 2026
+PASS
+
+BB6PairTrace19
+Mon Dec 28 10:40:45 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+6ff6ca4bba7e088857bfe1b2968349808292e89759a6de2ea95d66b3e206eadb  BB6PairTrace19.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 675.23
+user 606.84
+sys 3.78
+           350765056  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              207552  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 106  voluntary context switches
+              454597  involuntary context switches
+       4500437628102  instructions retired
+       1761912366736  cycles elapsed
+           358302368  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+6ff6ca4bba7e088857bfe1b2968349808292e89759a6de2ea95d66b3e206eadb  BB6PairTrace19.vo
+Mon Dec 28 10:52:01 UTC 2026
+PASS
+
+BB6PairTrace20
+Mon Dec 28 10:43:26 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+0d8e1f06fafd16f198f65199014e45ee66ea9bd03e7cff30400f509f4ace6a87  BB6PairTrace20.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 656.28
+user 602.12
+sys 3.28
+           346423296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              146800  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 100  voluntary context switches
+              392548  involuntary context switches
+       4500057484691  instructions retired
+       1756388596814  cycles elapsed
+           353780384  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+0d8e1f06fafd16f198f65199014e45ee66ea9bd03e7cff30400f509f4ace6a87  BB6PairTrace20.vo
+Mon Dec 28 10:54:23 UTC 2026
+PASS
+
+BB6PairTrace21
+Mon Dec 28 10:52:09 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+03094384311c922a9da126fbf385375d19633f7b368d0a42942aab95f2e42ea0  BB6PairTrace21.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 622.49
+user 576.00
+sys 3.32
+           349093888  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              303035  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              336890  involuntary context switches
+       4500932565280  instructions retired
+       1709921797579  cycles elapsed
+           354681504  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+03094384311c922a9da126fbf385375d19633f7b368d0a42942aab95f2e42ea0  BB6PairTrace21.vo
+Mon Dec 28 11:02:32 UTC 2026
+PASS
+
+BB6PairTrace22
+Mon Dec 28 10:52:06 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+b26037bba852079b8dd0e5b1576267af2283a1884ec6344cf24c8b0cf9543293  BB6PairTrace22.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 623.90
+user 576.56
+sys 3.38
+           355237888  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              321505  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              344294  involuntary context switches
+       4500959355596  instructions retired
+       1710514090728  cycles elapsed
+           362136224  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+b26037bba852079b8dd0e5b1576267af2283a1884ec6344cf24c8b0cf9543293  BB6PairTrace22.vo
+Mon Dec 28 11:02:30 UTC 2026
+PASS
+
+BB6PairTrace23
+Mon Dec 28 10:52:01 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+1d9b55cf141426af6fdd71e0968ac29eff198a55a3ffdb675faca17eb19654dd  BB6PairTrace23.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 623.28
+user 577.29
+sys 3.35
+           351256576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              289562  page reclaims
+                 268  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 492  voluntary context switches
+              337794  involuntary context switches
+       4501018888384  instructions retired
+       1711820909153  cycles elapsed
+           354058912  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+1d9b55cf141426af6fdd71e0968ac29eff198a55a3ffdb675faca17eb19654dd  BB6PairTrace23.vo
+Mon Dec 28 11:02:24 UTC 2026
+PASS
+
+BB6PairTrace24
+Mon Dec 28 10:54:23 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+b3b6e8a45e6ae9c573ca39bf883d0d6a049b073005784a7b8e4bc60aeb0c1c1a  BB6PairTrace24.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 619.03
+user 572.09
+sys 3.48
+           351453184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              370199  page reclaims
+                 272  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 715  voluntary context switches
+              346255  involuntary context switches
+       4501079698230  instructions retired
+       1706511791768  cycles elapsed
+           358007456  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+b3b6e8a45e6ae9c573ca39bf883d0d6a049b073005784a7b8e4bc60aeb0c1c1a  BB6PairTrace24.vo
+Mon Dec 28 11:04:42 UTC 2026
+PASS
+
+BB6PairTrace25
+Mon Dec 28 11:02:32 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+c821c6ec8ea509f4bfbd7e22c68c5ea21f54689bdfac02ddee8a7ad08c8be84f  BB6PairTrace25.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 709.83
+user 612.84
+sys 4.34
+           354107392  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              408933  page reclaims
+                 140  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+              456855  involuntary context switches
+       4504448067044  instructions retired
+       1769057487624  cycles elapsed
+           360727200  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+c821c6ec8ea509f4bfbd7e22c68c5ea21f54689bdfac02ddee8a7ad08c8be84f  BB6PairTrace25.vo
+Mon Dec 28 11:14:22 UTC 2026
+PASS
+
+BB6PairTrace26
+Mon Dec 28 11:02:30 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+0c9aafce10df2e9d51ef5d63ea51fc25c8249564f9d626c8dde7155864f76d74  BB6PairTrace26.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 710.70
+user 613.49
+sys 4.21
+           351698944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              337934  page reclaims
+                 144  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              458890  involuntary context switches
+       4501778065706  instructions retired
+       1770449111856  cycles elapsed
+           359039648  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+0c9aafce10df2e9d51ef5d63ea51fc25c8249564f9d626c8dde7155864f76d74  BB6PairTrace26.vo
+Mon Dec 28 11:14:21 UTC 2026
+PASS
+
+BB6PairTrace27
+Mon Dec 28 11:02:24 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+08947a663355c6ea6d88c0cb5545f187bde356401c825386c2bda90ec735a4c9  BB6PairTrace27.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 709.08
+user 612.01
+sys 4.39
+           396754944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              393774  page reclaims
+                 274  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 550  voluntary context switches
+              453977  involuntary context switches
+       4503668886778  instructions retired
+       1767610026675  cycles elapsed
+           403735224  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+08947a663355c6ea6d88c0cb5545f187bde356401c825386c2bda90ec735a4c9  BB6PairTrace27.vo
+Mon Dec 28 11:14:13 UTC 2026
+PASS
+
+BB6PairTrace28
+Mon Dec 28 11:04:42 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+26b3358a9dd521ad698a08771e6745a5ac499d6e1d34cfcc4c1097781a07f356  BB6PairTrace28.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 772.33
+user 626.30
+sys 5.64
+           355680256  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              534371  page reclaims
+                 270  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 492  voluntary context switches
+              621252  involuntary context switches
+       4504927367033  instructions retired
+       1800977872692  cycles elapsed
+           362562208  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+26b3358a9dd521ad698a08771e6745a5ac499d6e1d34cfcc4c1097781a07f356  BB6PairTrace28.vo
+Mon Dec 28 11:17:34 UTC 2026
+PASS
+
+BB6PairTrace29
+Mon Dec 28 11:14:22 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+7760d9d5ea574cbc1e1ba8f806bc54ecbfd822ea1f7f044964f3c9595fb3d30d  BB6PairTrace29.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 751.69
+user 623.02
+sys 5.42
+           349274112  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              384770  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              680798  involuntary context switches
+       4505254740554  instructions retired
+       1809726136655  cycles elapsed
+           356401824  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+7760d9d5ea574cbc1e1ba8f806bc54ecbfd822ea1f7f044964f3c9595fb3d30d  BB6PairTrace29.vo
+Mon Dec 28 11:26:54 UTC 2026
+PASS
+
+BB6PairTrace30
+Mon Dec 28 11:14:21 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+ddab0c6e00ad9f17cd8c76d3f784547cb556b0ecabb5be3408f87669c3e4e1fe  BB6PairTrace30.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 747.52
+user 619.00
+sys 5.41
+           350388224  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              407811  page reclaims
+                 264  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 160  voluntary context switches
+              676418  involuntary context switches
+       4504861199775  instructions retired
+       1798507370441  cycles elapsed
+           355812000  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+ddab0c6e00ad9f17cd8c76d3f784547cb556b0ecabb5be3408f87669c3e4e1fe  BB6PairTrace30.vo
+Mon Dec 28 11:26:48 UTC 2026
+PASS
+
+BB6PairTrace31
+Mon Dec 28 11:14:13 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+3a3988cc0b6fa6d98a2ab9db26172d6fb4aa6a5d67c3051eeaf7f04f25ef9664  BB6PairTrace31.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 756.61
+user 626.89
+sys 5.53
+           350928896  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              399272  page reclaims
+                 265  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 711  voluntary context switches
+              687645  involuntary context switches
+       4505079579176  instructions retired
+       1819716372165  cycles elapsed
+           357253792  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+3a3988cc0b6fa6d98a2ab9db26172d6fb4aa6a5d67c3051eeaf7f04f25ef9664  BB6PairTrace31.vo
+Mon Dec 28 11:26:50 UTC 2026
+PASS
+
+BB6PairTrace32
+Mon Dec 28 11:17:34 UTC 2026
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+1ce79b357bec02e197d2c593e0e7a45ae3e481b8530b63e7bac5424463fd68b0  BB6PairTrace32.vo
+Warning: Native compiler is disabled, falling back to VM conversion test.
+         [native-compiler-disabled,native-compiler,default]
+real 665.41
+user 592.28
+sys 3.61
+           356548608  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              176996  page reclaims
+                 266  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 710  voluntary context switches
+              460086  involuntary context switches
+       4458869282546  instructions retired
+       1735433865314  cycles elapsed
+           363594400  peak memory footprint
+a7b22a409d9bd2a52306df4ed53eed09af2ff3eb88898d5c98fab36a048d5b7a  BB6PairLoop.vo
+373e366d97f609a09d75feedc51cbee508abd405b437b406a84b7b06c29f4d92  BB6PairEngine.vo
+1ce79b357bec02e197d2c593e0e7a45ae3e481b8530b63e7bac5424463fd68b0  BB6PairTrace32.vo
+Mon Dec 28 11:28:40 UTC 2026
+PASS

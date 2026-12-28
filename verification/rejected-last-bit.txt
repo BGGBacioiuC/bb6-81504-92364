@@ -1,0 +1,46 @@
+Mon Dec 28 11:26:25 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.19 secs (0.099u,0.034s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace32.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.004u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./CorruptTrace32.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.009 secs (0.005u,0.002s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 126.493 secs (122.28u,0.325s)
+File "./CorruptTrace32.v", line 52, characters 44-48:
+Error:
+The term "eq_refl" has type "true = true" while it is expected to have type
+ "segment
+    (Nat.of_num_uint
+       (Number.UIntDecimal
+          (Decimal.D1
+             (Decimal.D0 (Decimal.D6 (Decimal.D8 (Decimal.D1 Decimal.Nil)))))))
+    2496 input output = true".
+
+real 126.83
+user 122.58
+sys 0.52
+           619544576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               75760  page reclaims
+                2499  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 501  voluntary context switches
+               23799  involuntary context switches
+        936778412478  instructions retired
+        371638625129  cycles elapsed
+           598967256  peak memory footprint
+Mon Dec 28 11:28:32 UTC 2026

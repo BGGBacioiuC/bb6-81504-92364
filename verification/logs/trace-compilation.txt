@@ -1,0 +1,1279 @@
+BB6PairTrace01
+Mon Dec 28 09:43:20 UTC 2026
+Chars 132 - 174 [From~BusyCoq~Require~Import~BB...] 0.107 secs (0.085u,0.022s)
+Chars 175 - 214 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 215 - 251 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 252 - 282 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 284 - 299 [Module~Trace01.] 0. secs (0.u,0.s)
+Chars 300 - 1415 [Definition~input~:=~~~of_codes...] 0.004 secs (0.003u,0.001s)
+Chars 1416 - 3408 [Definition~output~:=~~~of_code...] 0.004 secs (0.003u,0.001s)
+File "./BB6PairTrace01.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 3409 - 3473 [Theorem~replay~:~segment~10681...] 0.002 secs (0.001u,0.s)
+Chars 3474 - 3480 [Proof.] 0. secs (0.u,0.s)
+Chars 3481 - 3517 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 3518 - 3522 [Qed.] 135.094 secs (125.836u,0.675s)
+Chars 3523 - 3535 [End~Trace01.] 0. secs (0.u,0.s)
+real 135.65
+user 126.19
+sys 1.04
+           549175296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              120583  page reclaims
+                6168  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 213  voluntary context switches
+               69940  involuntary context switches
+        946469584420  instructions retired
+        385995253656  cycles elapsed
+           600376280  peak memory footprint
+Mon Dec 28 09:45:36 UTC 2026
+PASS
+
+BB6PairTrace02
+Mon Dec 28 09:43:32 UTC 2026
+Chars 138 - 180 [From~BusyCoq~Require~Import~BB...] 0.116 secs (0.089u,0.024s)
+Chars 181 - 220 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 221 - 257 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 258 - 288 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 290 - 305 [Module~Trace02.] 0. secs (0.u,0.s)
+Chars 306 - 2297 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2298 - 4290 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace02.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4291 - 4355 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4356 - 4362 [Proof.] 0. secs (0.u,0.s)
+Chars 4363 - 4399 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4400 - 4404 [Qed.] 132.664 secs (125.598u,0.805s)
+Chars 4405 - 4417 [End~Trace02.] 0. secs (0.u,0.s)
+real 133.06
+user 125.96
+sys 1.05
+           525221888  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              168177  page reclaims
+                2900  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  52  voluntary context switches
+               72946  involuntary context switches
+        946642934240  instructions retired
+        385190348575  cycles elapsed
+           601654232  peak memory footprint
+Mon Dec 28 09:45:45 UTC 2026
+PASS
+
+BB6PairTrace03
+Mon Dec 28 09:43:32 UTC 2026
+Chars 138 - 180 [From~BusyCoq~Require~Import~BB...] 0.129 secs (0.093u,0.033s)
+Chars 181 - 220 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 221 - 257 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 258 - 288 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 290 - 305 [Module~Trace03.] 0. secs (0.u,0.s)
+Chars 306 - 2297 [Definition~input~:=~~~of_codes...] 0.006 secs (0.004u,0.002s)
+Chars 2298 - 4290 [Definition~output~:=~~~of_code...] 0.006 secs (0.004u,0.001s)
+File "./BB6PairTrace03.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4291 - 4355 [Theorem~replay~:~segment~10681...] 0.006 secs (0.003u,0.002s)
+Chars 4356 - 4362 [Proof.] 0. secs (0.u,0.s)
+Chars 4363 - 4399 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4400 - 4404 [Qed.] 131.53 secs (124.78u,0.702s)
+Chars 4405 - 4417 [End~Trace03.] 0. secs (0.u,0.s)
+real 131.94
+user 125.15
+sys 0.95
+           532398080  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              136400  page reclaims
+                1890  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  21  voluntary context switches
+               71826  involuntary context switches
+        946574032282  instructions retired
+        382282296302  cycles elapsed
+           600605656  peak memory footprint
+Mon Dec 28 09:45:44 UTC 2026
+PASS
+
+BB6PairTrace04
+Mon Dec 28 09:45:56 UTC 2026
+Chars 138 - 180 [From~BusyCoq~Require~Import~BB...] 0.148 secs (0.094u,0.026s)
+Chars 181 - 220 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 221 - 257 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 258 - 288 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 290 - 305 [Module~Trace04.] 0. secs (0.u,0.s)
+Chars 306 - 2297 [Definition~input~:=~~~of_codes...] 0.005 secs (0.004u,0.001s)
+Chars 2298 - 4290 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace04.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4291 - 4355 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4356 - 4362 [Proof.] 0. secs (0.u,0.s)
+Chars 4363 - 4399 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4400 - 4404 [Qed.] 151.106 secs (130.165u,0.855s)
+Chars 4405 - 4417 [End~Trace04.] 0. secs (0.u,0.s)
+real 152.17
+user 130.54
+sys 1.27
+           544735232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              120688  page reclaims
+                5590  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 171  voluntary context switches
+               82453  involuntary context switches
+        946903109470  instructions retired
+        383883003154  cycles elapsed
+           598393768  peak memory footprint
+Mon Dec 28 09:48:28 UTC 2026
+PASS
+
+BB6PairTrace05
+Mon Dec 28 09:45:45 UTC 2026
+Chars 138 - 180 [From~BusyCoq~Require~Import~BB...] 0.118 secs (0.091u,0.023s)
+Chars 181 - 220 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 221 - 257 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 258 - 288 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 290 - 305 [Module~Trace05.] 0. secs (0.u,0.s)
+Chars 306 - 2297 [Definition~input~:=~~~of_codes...] 0.005 secs (0.004u,0.001s)
+Chars 2298 - 4290 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace05.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4291 - 4355 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4356 - 4362 [Proof.] 0. secs (0.u,0.s)
+Chars 4363 - 4399 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4400 - 4404 [Qed.] 148.24 secs (129.91u,0.797s)
+Chars 4405 - 4417 [End~Trace05.] 0.001 secs (0.u,0.s)
+real 148.72
+user 130.28
+sys 1.03
+           547930112  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              126014  page reclaims
+                1919  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  25  voluntary context switches
+               77962  involuntary context switches
+        946600903893  instructions retired
+        385481124266  cycles elapsed
+           598164440  peak memory footprint
+Mon Dec 28 09:48:13 UTC 2026
+PASS
+
+BB6PairTrace06
+Mon Dec 28 09:45:44 UTC 2026
+Chars 140 - 182 [From~BusyCoq~Require~Import~BB...] 0.115 secs (0.091u,0.022s)
+Chars 183 - 222 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 223 - 259 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 260 - 290 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 292 - 307 [Module~Trace06.] 0. secs (0.u,0.s)
+Chars 308 - 2299 [Definition~input~:=~~~of_codes...] 0.004 secs (0.003u,0.001s)
+Chars 2300 - 4292 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace06.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4293 - 4357 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4358 - 4364 [Proof.] 0. secs (0.u,0.s)
+Chars 4365 - 4401 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4402 - 4406 [Qed.] 147.64 secs (129.62u,0.796s)
+Chars 4407 - 4419 [End~Trace06.] 0. secs (0.u,0.s)
+real 148.21
+user 129.99
+sys 1.04
+           549552128  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              127267  page reclaims
+                2766  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  57  voluntary context switches
+               75855  involuntary context switches
+        946611204905  instructions retired
+        384901039269  cycles elapsed
+           600507352  peak memory footprint
+Mon Dec 28 09:48:12 UTC 2026
+PASS
+
+BB6PairTrace07
+Mon Dec 28 09:48:28 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.145 secs (0.094u,0.022s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace07.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace07.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 181.903 secs (134.829u,1.22s)
+Chars 4409 - 4421 [End~Trace07.] 0. secs (0.u,0.s)
+real 182.50
+user 135.22
+sys 1.49
+           513638400  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              183620  page reclaims
+                2490  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  47  voluntary context switches
+               97387  involuntary context switches
+        947593984622  instructions retired
+        392800040056  cycles elapsed
+           582845376  peak memory footprint
+Mon Dec 28 09:51:31 UTC 2026
+PASS
+
+BB6PairTrace08
+Mon Dec 28 09:48:13 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.133 secs (0.091u,0.022s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace08.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.007 secs (0.005u,0.001s)
+File "./BB6PairTrace08.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.005 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 181.574 secs (135.437u,1.124s)
+Chars 4409 - 4421 [End~Trace08.] 0.009 secs (0.u,0.s)
+real 182.25
+user 135.85
+sys 1.41
+           519864320  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              179752  page reclaims
+                2294  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  61  voluntary context switches
+               92005  involuntary context switches
+        947490230964  instructions retired
+        394635939567  cycles elapsed
+           600359896  peak memory footprint
+Mon Dec 28 09:51:16 UTC 2026
+PASS
+
+BB6PairTrace09
+Mon Dec 28 09:48:12 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.129 secs (0.092u,0.022s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace09.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace09.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 179.871 secs (134.09u,1.107s)
+Chars 4409 - 4421 [End~Trace09.] 0. secs (0.u,0.s)
+real 180.55
+user 134.48
+sys 1.45
+           526893056  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              152145  page reclaims
+                3485  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 125  voluntary context switches
+               93816  involuntary context switches
+        947407231903  instructions retired
+        389936251052  cycles elapsed
+           598049752  peak memory footprint
+Mon Dec 28 09:51:13 UTC 2026
+PASS
+
+BB6PairTrace10
+Mon Dec 28 09:51:31 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.23 secs (0.093u,0.027s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace10.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4282 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace10.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4283 - 4347 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4348 - 4354 [Proof.] 0. secs (0.u,0.s)
+Chars 4355 - 4391 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4392 - 4396 [Qed.] 196.303 secs (133.988u,1.202s)
+Chars 4397 - 4409 [End~Trace10.] 0. secs (0.u,0.s)
+real 197.14
+user 134.36
+sys 1.55
+           507117568  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              190474  page reclaims
+                3871  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 552  voluntary context switches
+               94388  involuntary context switches
+        947338820377  instructions retired
+        390286784345  cycles elapsed
+           599851992  peak memory footprint
+Mon Dec 28 09:54:48 UTC 2026
+PASS
+
+BB6PairTrace11
+Mon Dec 28 09:51:16 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.111 secs (0.09u,0.02s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace11.] 0. secs (0.u,0.s)
+Chars 310 - 2289 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2290 - 4282 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace11.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4283 - 4347 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4348 - 4354 [Proof.] 0. secs (0.u,0.s)
+Chars 4355 - 4391 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4392 - 4396 [Qed.] 194.832 secs (134.005u,1.136s)
+Chars 4397 - 4409 [End~Trace11.] 0. secs (0.u,0.s)
+real 195.38
+user 134.39
+sys 1.38
+           547028992  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              161388  page reclaims
+                2225  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  39  voluntary context switches
+               94346  involuntary context switches
+        947480468560  instructions retired
+        390389898957  cycles elapsed
+           598164440  peak memory footprint
+Mon Dec 28 09:54:31 UTC 2026
+PASS
+
+BB6PairTrace12
+Mon Dec 28 09:51:13 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.173 secs (0.091u,0.028s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace12.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4252 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace12.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4253 - 4317 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4318 - 4324 [Proof.] 0. secs (0.u,0.s)
+Chars 4325 - 4361 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4362 - 4366 [Qed.] 192.822 secs (132.634u,1.101s)
+Chars 4367 - 4379 [End~Trace12.] 0.001 secs (0.u,0.s)
+real 193.52
+user 133.02
+sys 1.38
+           547356672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              162476  page reclaims
+                2499  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 545  voluntary context switches
+               88092  involuntary context switches
+        947427981463  instructions retired
+        387213785506  cycles elapsed
+           598377432  peak memory footprint
+Mon Dec 28 09:54:27 UTC 2026
+PASS
+
+BB6PairTrace13
+Mon Dec 28 09:54:48 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.17 secs (0.092u,0.029s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace13.] 0. secs (0.u,0.s)
+Chars 310 - 2259 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2260 - 4252 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace13.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4253 - 4317 [Theorem~replay~:~segment~10681...] 0.005 secs (0.003u,0.002s)
+Chars 4318 - 4324 [Proof.] 0. secs (0.u,0.s)
+Chars 4325 - 4361 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4362 - 4366 [Qed.] 181.024 secs (133.88u,0.888s)
+Chars 4367 - 4379 [End~Trace13.] 0. secs (0.u,0.s)
+real 181.78
+user 134.26
+sys 1.17
+           546930688  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              130041  page reclaims
+                3149  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 499  voluntary context switches
+               84637  involuntary context switches
+        947095387673  instructions retired
+        389330039782  cycles elapsed
+           598983640  peak memory footprint
+Mon Dec 28 09:57:50 UTC 2026
+PASS
+
+BB6PairTrace14
+Mon Dec 28 09:54:31 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.182 secs (0.106u,0.023s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace14.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.014 secs (0.004u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace14.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 180.532 secs (132.457u,1.049s)
+Chars 4409 - 4421 [End~Trace14.] 0. secs (0.u,0.s)
+real 181.21
+user 132.85
+sys 1.36
+           548569088  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              176883  page reclaims
+                3310  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 321  voluntary context switches
+               87817  involuntary context switches
+        946837779341  instructions retired
+        385443600209  cycles elapsed
+           596820904  peak memory footprint
+Mon Dec 28 09:57:33 UTC 2026
+PASS
+
+BB6PairTrace15
+Mon Dec 28 09:54:27 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.174 secs (0.092u,0.029s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace15.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.007 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace15.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 185.619 secs (133.675u,0.97s)
+Chars 4409 - 4421 [End~Trace15.] 0. secs (0.u,0.s)
+real 186.17
+user 134.04
+sys 1.23
+           549306368  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              147153  page reclaims
+                2569  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 682  voluntary context switches
+               85459  involuntary context switches
+        946685134379  instructions retired
+        388568139511  cycles elapsed
+           599589848  peak memory footprint
+Mon Dec 28 09:57:33 UTC 2026
+PASS
+
+BB6PairTrace16
+Mon Dec 28 09:57:50 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.166 secs (0.091u,0.027s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace16.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.004 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.004 secs (0.003u,0.001s)
+File "./BB6PairTrace16.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 206.76 secs (133.924u,1.259s)
+Chars 4409 - 4421 [End~Trace16.] 0. secs (0.u,0.s)
+real 207.42
+user 134.29
+sys 1.58
+           547405824  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              196666  page reclaims
+                3893  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 573  voluntary context switches
+               99825  involuntary context switches
+        947927124918  instructions retired
+        390277624289  cycles elapsed
+           597197736  peak memory footprint
+Mon Dec 28 10:01:18 UTC 2026
+PASS
+
+BB6PairTrace17
+Mon Dec 28 09:57:33 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.183 secs (0.092u,0.029s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace17.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.006 secs (0.004u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.008 secs (0.004u,0.001s)
+File "./BB6PairTrace17.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 208.594 secs (134.692u,1.196s)
+Chars 4409 - 4421 [End~Trace17.] 0. secs (0.u,0.s)
+real 209.17
+user 135.07
+sys 1.46
+           547979264  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              172618  page reclaims
+                2487  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 670  voluntary context switches
+               98128  involuntary context switches
+        947969785633  instructions retired
+        392542122146  cycles elapsed
+           598131672  peak memory footprint
+Mon Dec 28 10:01:02 UTC 2026
+PASS
+
+BB6PairTrace18
+Mon Dec 28 09:57:33 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.198 secs (0.103u,0.026s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace18.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.013 secs (0.007u,0.001s)
+Chars 2302 - 4288 [Definition~output~:=~~~of_code...] 0.008 secs (0.004u,0.001s)
+File "./BB6PairTrace18.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4289 - 4353 [Theorem~replay~:~segment~10681...] 0.005 secs (0.003u,0.001s)
+Chars 4354 - 4360 [Proof.] 0. secs (0.u,0.s)
+Chars 4361 - 4397 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4398 - 4402 [Qed.] 207.768 secs (134.941u,1.234s)
+Chars 4403 - 4415 [End~Trace18.] 0. secs (0.u,0.s)
+real 208.41
+user 135.33
+sys 1.50
+           547717120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              183997  page reclaims
+                2563  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  93  voluntary context switches
+               98431  involuntary context switches
+        947602880848  instructions retired
+        393347946956  cycles elapsed
+           597033944  peak memory footprint
+Mon Dec 28 10:01:02 UTC 2026
+PASS
+
+BB6PairTrace19
+Mon Dec 28 10:01:18 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.167 secs (0.092u,0.027s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace19.] 0. secs (0.u,0.s)
+Chars 310 - 2295 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2296 - 4288 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace19.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4289 - 4353 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4354 - 4360 [Proof.] 0. secs (0.u,0.s)
+Chars 4361 - 4397 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4398 - 4402 [Qed.] 196.756 secs (134.109u,1.327s)
+Chars 4403 - 4415 [End~Trace19.] 0. secs (0.u,0.s)
+real 197.55
+user 134.50
+sys 1.62
+           547356672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              186515  page reclaims
+                2895  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 484  voluntary context switches
+              116503  involuntary context switches
+        947571988740  instructions retired
+        391351208520  cycles elapsed
+           598672344  peak memory footprint
+Mon Dec 28 10:04:35 UTC 2026
+PASS
+
+BB6PairTrace20
+Mon Dec 28 10:01:02 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.114 secs (0.09u,0.023s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace20.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4282 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace20.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4283 - 4347 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4348 - 4354 [Proof.] 0. secs (0.u,0.s)
+Chars 4355 - 4391 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4392 - 4396 [Qed.] 200.126 secs (134.69u,1.2s)
+Chars 4397 - 4409 [End~Trace20.] 0. secs (0.u,0.s)
+real 200.80
+user 135.06
+sys 1.53
+           546996224  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              150789  page reclaims
+                3197  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 246  voluntary context switches
+              116940  involuntary context switches
+        947395577161  instructions retired
+        393045065140  cycles elapsed
+           598868952  peak memory footprint
+Mon Dec 28 10:04:23 UTC 2026
+PASS
+
+BB6PairTrace21
+Mon Dec 28 10:01:02 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.174 secs (0.093u,0.028s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace21.] 0. secs (0.u,0.s)
+Chars 310 - 2289 [Definition~input~:=~~~of_codes...] 0.005 secs (0.004u,0.001s)
+Chars 2290 - 4282 [Definition~output~:=~~~of_code...] 0.009 secs (0.006u,0.001s)
+File "./BB6PairTrace21.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4283 - 4347 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4348 - 4354 [Proof.] 0. secs (0.u,0.s)
+Chars 4355 - 4391 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4392 - 4396 [Qed.] 200.5 secs (134.756u,1.316s)
+Chars 4397 - 4409 [End~Trace21.] 0. secs (0.u,0.s)
+real 201.11
+user 135.14
+sys 1.60
+           546930688  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              181210  page reclaims
+                2566  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 587  voluntary context switches
+              115933  involuntary context switches
+        947764717145  instructions retired
+        393227405024  cycles elapsed
+           597771224  peak memory footprint
+Mon Dec 28 10:04:23 UTC 2026
+PASS
+
+BB6PairTrace22
+Mon Dec 28 10:04:35 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.129 secs (0.09u,0.023s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace22.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4252 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace22.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4253 - 4317 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4318 - 4324 [Proof.] 0. secs (0.u,0.s)
+Chars 4325 - 4361 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4362 - 4366 [Qed.] 181.991 secs (134.079u,0.941s)
+Chars 4367 - 4379 [End~Trace22.] 0. secs (0.u,0.s)
+real 182.58
+user 134.48
+sys 1.23
+           547930112  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              134971  page reclaims
+                2918  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 178  voluntary context switches
+               90988  involuntary context switches
+        946769132212  instructions retired
+        390733077022  cycles elapsed
+           597296088  peak memory footprint
+Mon Dec 28 10:07:38 UTC 2026
+PASS
+
+BB6PairTrace23
+Mon Dec 28 10:04:23 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.226 secs (0.096u,0.027s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace23.] 0. secs (0.u,0.s)
+Chars 310 - 2259 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2260 - 4252 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace23.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4253 - 4317 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4318 - 4324 [Proof.] 0. secs (0.u,0.s)
+Chars 4325 - 4361 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4362 - 4366 [Qed.] 184.317 secs (134.702u,1.143s)
+Chars 4367 - 4379 [End~Trace23.] 0.001 secs (0.u,0.s)
+real 184.99
+user 135.09
+sys 1.40
+           548192256  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              175762  page reclaims
+                2189  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 310  voluntary context switches
+               98134  involuntary context switches
+        947288254218  instructions retired
+        391664863143  cycles elapsed
+           595936168  peak memory footprint
+Mon Dec 28 10:07:28 UTC 2026
+PASS
+
+BB6PairTrace24
+Mon Dec 28 10:04:23 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.233 secs (0.102u,0.028s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace24.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.004u,0.001s)
+Chars 2302 - 4276 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace24.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4277 - 4341 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4342 - 4348 [Proof.] 0. secs (0.u,0.s)
+Chars 4349 - 4385 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4386 - 4390 [Qed.] 183.414 secs (133.702u,1.117s)
+Chars 4391 - 4403 [End~Trace24.] 0. secs (0.u,0.s)
+real 184.37
+user 134.09
+sys 1.55
+           549240832  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              174062  page reclaims
+                4716  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 935  voluntary context switches
+               95518  involuntary context switches
+        947079223317  instructions retired
+        389713635091  cycles elapsed
+           599950296  peak memory footprint
+Mon Dec 28 10:07:27 UTC 2026
+PASS
+
+BB6PairTrace25
+Mon Dec 28 10:07:38 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.12 secs (0.092u,0.022s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace25.] 0. secs (0.u,0.s)
+Chars 310 - 2283 [Definition~input~:=~~~of_codes...] 0.008 secs (0.005u,0.001s)
+Chars 2284 - 4276 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace25.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4277 - 4341 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4342 - 4348 [Proof.] 0. secs (0.u,0.s)
+Chars 4349 - 4385 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4386 - 4390 [Qed.] 188.352 secs (134.615u,1.191s)
+Chars 4391 - 4403 [End~Trace25.] 0. secs (0.u,0.s)
+real 188.94
+user 135.00
+sys 1.46
+           548061184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              171105  page reclaims
+                2500  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  64  voluntary context switches
+              101819  involuntary context switches
+        947644207255  instructions retired
+        392117075819  cycles elapsed
+           597083048  peak memory footprint
+Mon Dec 28 10:10:47 UTC 2026
+PASS
+
+BB6PairTrace26
+Mon Dec 28 10:07:28 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.114 secs (0.092u,0.02s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace26.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.004u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.006 secs (0.004u,0.001s)
+File "./BB6PairTrace26.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 188.973 secs (134.118u,1.098s)
+Chars 4409 - 4421 [End~Trace26.] 0. secs (0.u,0.s)
+real 189.90
+user 134.51
+sys 1.45
+           549371904  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              148076  page reclaims
+                3491  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 364  voluntary context switches
+               99084  involuntary context switches
+        946957660919  instructions retired
+        390395466140  cycles elapsed
+           601670616  peak memory footprint
+Mon Dec 28 10:10:38 UTC 2026
+PASS
+
+BB6PairTrace27
+Mon Dec 28 10:07:27 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.211 secs (0.095u,0.028s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace27.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4276 [Definition~output~:=~~~of_code...] 0.004 secs (0.003u,0.001s)
+File "./BB6PairTrace27.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4277 - 4341 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4342 - 4348 [Proof.] 0. secs (0.u,0.s)
+Chars 4349 - 4385 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4386 - 4390 [Qed.] 189.632 secs (135.176u,1.193s)
+Chars 4391 - 4403 [End~Trace27.] 0.008 secs (0.u,0.s)
+real 190.54
+user 135.55
+sys 1.54
+           547635200  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              170782  page reclaims
+                3412  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 829  voluntary context switches
+              101854  involuntary context switches
+        947587076000  instructions retired
+        393978587125  cycles elapsed
+           600327128  peak memory footprint
+Mon Dec 28 10:10:38 UTC 2026
+PASS
+
+BB6PairTrace28
+Mon Dec 28 10:10:47 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.128 secs (0.092u,0.024s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace28.] 0. secs (0.u,0.s)
+Chars 310 - 2283 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2284 - 4276 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace28.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4277 - 4341 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4342 - 4348 [Proof.] 0. secs (0.u,0.s)
+Chars 4349 - 4385 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4386 - 4390 [Qed.] 231.257 secs (140.969u,2.806s)
+Chars 4391 - 4403 [End~Trace28.] 0.001 secs (0.u,0.s)
+real 232.06
+user 141.36
+sys 3.23
+           547356672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              325520  page reclaims
+                5009  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 347  voluntary context switches
+              213513  involuntary context switches
+        950998250766  instructions retired
+        416238736907  cycles elapsed
+           598361048  peak memory footprint
+Mon Dec 28 10:14:39 UTC 2026
+PASS
+
+BB6PairTrace29
+Mon Dec 28 10:10:38 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.206 secs (0.094u,0.027s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace29.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace29.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 227.43 secs (140.01u,2.681s)
+Chars 4409 - 4421 [End~Trace29.] 0. secs (0.u,0.s)
+real 228.04
+user 140.40
+sys 2.96
+           547307520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              313670  page reclaims
+                2207  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 351  voluntary context switches
+              204002  involuntary context switches
+        950936429254  instructions retired
+        412554651207  cycles elapsed
+           599344088  peak memory footprint
+Mon Dec 28 10:14:26 UTC 2026
+PASS
+
+BB6PairTrace30
+Mon Dec 28 10:10:38 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.209 secs (0.096u,0.027s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace30.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.004u,0.001s)
+File "./BB6PairTrace30.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 223.716 secs (138.307u,2.593s)
+Chars 4409 - 4421 [End~Trace30.] 0.007 secs (0.u,0.s)
+real 224.65
+user 138.69
+sys 3.03
+           547586048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              299584  page reclaims
+                4709  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1098  voluntary context switches
+              200327  involuntary context switches
+        950697981309  instructions retired
+        407275990171  cycles elapsed
+           598524888  peak memory footprint
+Mon Dec 28 10:14:23 UTC 2026
+PASS
+
+BB6PairTrace31
+Mon Dec 28 10:14:39 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.194 secs (0.098u,0.032s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace31.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace31.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 271.28 secs (148.37u,3.876s)
+Chars 4409 - 4421 [End~Trace31.] 0.022 secs (0.u,0.001s)
+real 272.47
+user 148.75
+sys 4.19
+           547553280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              410276  page reclaims
+                3183  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 873  voluntary context switches
+              305419  involuntary context switches
+        953599321510  instructions retired
+        437222236313  cycles elapsed
+           602309592  peak memory footprint
+Mon Dec 28 10:19:12 UTC 2026
+PASS
+
+BB6PairTrace32
+Mon Dec 28 10:14:26 UTC 2026
+Chars 142 - 184 [From~BusyCoq~Require~Import~BB...] 0.203 secs (0.098u,0.032s)
+Chars 185 - 224 [From~Coq~Require~Import~PrimIn...] 0. secs (0.u,0.s)
+Chars 225 - 261 [Import~ListNotations~Tiles~Evi...] 0. secs (0.u,0.s)
+Chars 262 - 292 [#[local]~Open~Scope~uint63_scope.] 0. secs (0.u,0.s)
+Chars 294 - 309 [Module~Trace32.] 0. secs (0.u,0.s)
+Chars 310 - 2301 [Definition~input~:=~~~of_codes...] 0.005 secs (0.003u,0.001s)
+Chars 2302 - 4294 [Definition~output~:=~~~of_code...] 0.005 secs (0.003u,0.001s)
+File "./BB6PairTrace32.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Chars 4295 - 4359 [Theorem~replay~:~segment~10681...] 0.004 secs (0.003u,0.001s)
+Chars 4360 - 4366 [Proof.] 0. secs (0.u,0.s)
+Chars 4367 - 4403 [(native_cast_no_check~(eq_refl...] 0. secs (0.u,0.s)
+Chars 4404 - 4408 [Qed.] 272.256 secs (145.636u,3.781s)
+Chars 4409 - 4421 [End~Trace32.] 0.001 secs (0.u,0.s)
+real 273.28
+user 146.03
+sys 4.23
+           510328832  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              383790  page reclaims
+                5521  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1292  voluntary context switches
+              298624  involuntary context switches
+        944548028598  instructions retired
+        429130060835  cycles elapsed
+           596100008  peak memory footprint
+Mon Dec 28 10:18:59 UTC 2026
+PASS

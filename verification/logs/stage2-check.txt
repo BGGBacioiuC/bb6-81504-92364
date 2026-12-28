@@ -1,0 +1,47 @@
+BB6Holdouts
+real 40.81
+user 34.49
+sys 0.30
+           277561344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               25787  page reclaims
+                 265  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  30  voluntary context switches
+               17432  involuntary context switches
+        359273578791  instructions retired
+         99401631970  cycles elapsed
+           281084528  peak memory footprint
+PASS
+
+coqchk -silent -bytecode-compiler yes -Q . BusyCoq -norec BusyCoq.PairStage2
+Mon Dec 28 11:28:42 UTC 2026
+real 0.34
+user 0.27
+sys 0.05
+           180731904  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               11312  page reclaims
+                 133  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  68  voluntary context switches
+                  24  involuntary context switches
+          2916374525  instructions retired
+          1004065463  cycles elapsed
+           177734136  peak memory footprint
+Mon Dec 28 11:28:42 UTC 2026
+PASS
