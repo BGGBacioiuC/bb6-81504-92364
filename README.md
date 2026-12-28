@@ -11,7 +11,7 @@ Both machines run forever from the all-zero tape in state A. These are two separ
 
 Both non-halting proofs and the audit passed a clean build with Coq 8.20.1. The separate `coqchk` pass is in progress.
 
-[Identifier checks](verification/identifiers.md) · [Final Rocq theorems](proof/BB6Pair.v) · [Proof explained](ARGUMENT.md) · [Independent statement audit](audit/PairAudit.v) · [Verification record](verification/README.md)
+[BusyCoq PR #167](https://github.com/ccz181078/busycoq/pull/167) · [Identifier checks](verification/identifiers.md) · [Final Rocq theorems](proof/BB6Pair.v) · [Proof explained](ARGUMENT.md) · [Independent statement audit](audit/PairAudit.v) · [Verification record](verification/README.md)
 
 ```coq
 M81504.nonhalt : ~ halts M81504.tm c0
