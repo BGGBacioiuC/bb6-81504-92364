@@ -7,6 +7,10 @@ Both machines run forever from the all-zero tape in state A. These are two separ
 | #231 | [81504](https://github.com/ccz181078/busycoq/blob/d5319045253fda8ea513da0f3d668e98a7c6af0d/verify/Enumerate62Data.v#L14519) | `1RB1RA_0LC0RF_1LD1LC_1RE1LB_---0RA_1RF0RD` | **Non-halting** |
 | #254 | [92364](https://github.com/ccz181078/busycoq/blob/d5319045253fda8ea513da0f3d668e98a7c6af0d/verify/Enumerate62Data.v#L8052) | `1RB1RA_1LC1RE_---0LD_1LE1LD_0RA0LF_1LF0LB` | **Non-halting** |
 
+**Verification status**
+
+Rocq compiled both proofs and the statement audit. The separate `coqchk` pass and fresh rebuild are in progress. This is an independent contribution awaiting community review.
+
 [Identifier checks](verification/identifiers.md) · [Final Rocq theorems](proof/BB6Pair.v) · [Proof explained](ARGUMENT.md) · [Independent statement audit](audit/PairAudit.v) · [Verification record](verification/README.md)
 
 ```coq
