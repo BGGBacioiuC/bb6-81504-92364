@@ -22,7 +22,7 @@ The local recheck used the following split. It covers the imported modules befor
 2. Run the same recursive command separately for each of `BB6PairTrace01` through `BB6PairTrace32`. Every long conversion runs again using the VM. The warning about disabled native compilation is expected in these checks.
 3. Check `BB6Pair` and `PairAudit` in that order using `-norec`. This option checks the named module and skips the imports checked in the previous steps. All 38 local proof object hashes must still agree. For one recursive invocation on the whole dependency graph use `JOBS=2 sh verify.sh serial` instead.
 
-The first compilation and statement audit passed. The clean rebuild and the second check of all 32 sections are in progress. This snapshot makes no claim that the full second pass is complete.
+The [clean build](logs/clean-compilation.txt) passed with two workers in 2,723.49 seconds elapsed, using 4,480.91 CPU seconds. The separate VM recheck of all 32 sections is in progress. [The Stage 2 application](stage2.md) uses the newer list.
 
 ## Checking the two subtrees
 

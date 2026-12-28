@@ -1,0 +1,267 @@
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.2
+Mode build, workers 2, BusyCoq d5319045253fda8ea513da0f3d668e98a7c6af0d
+verify.sh: OK
+audit/Pair.make: OK
+audit/PairAudit.v: OK
+proof/BB6Pair.v: OK
+proof/BB6PairEnds.v: OK
+proof/BB6PairEngine.v: OK
+proof/BB6PairLoop.v: OK
+proof/BB6PairSound.v: OK
+proof/BB6PairTrace01.v: OK
+proof/BB6PairTrace02.v: OK
+proof/BB6PairTrace03.v: OK
+proof/BB6PairTrace04.v: OK
+proof/BB6PairTrace05.v: OK
+proof/BB6PairTrace06.v: OK
+proof/BB6PairTrace07.v: OK
+proof/BB6PairTrace08.v: OK
+proof/BB6PairTrace09.v: OK
+proof/BB6PairTrace10.v: OK
+proof/BB6PairTrace11.v: OK
+proof/BB6PairTrace12.v: OK
+proof/BB6PairTrace13.v: OK
+proof/BB6PairTrace14.v: OK
+proof/BB6PairTrace15.v: OK
+proof/BB6PairTrace16.v: OK
+proof/BB6PairTrace17.v: OK
+proof/BB6PairTrace18.v: OK
+proof/BB6PairTrace19.v: OK
+proof/BB6PairTrace20.v: OK
+proof/BB6PairTrace21.v: OK
+proof/BB6PairTrace22.v: OK
+proof/BB6PairTrace23.v: OK
+proof/BB6PairTrace24.v: OK
+proof/BB6PairTrace25.v: OK
+proof/BB6PairTrace26.v: OK
+proof/BB6PairTrace27.v: OK
+proof/BB6PairTrace28.v: OK
+proof/BB6PairTrace29.v: OK
+proof/BB6PairTrace30.v: OK
+proof/BB6PairTrace31.v: OK
+proof/BB6PairTrace32.v: OK
+tools/replay.cpp: OK
+tools/return.py: OK
+tools/figure.js: OK
+verification/return.svg: OK
+Starting build
+coqc -q -Q . BusyCoq BB6PairLoop.v
+Closed under the global context
+Closed under the global context
+Closed under the global context
+coqc -q -Q . BusyCoq BB6PairEngine.v
+coqc -q -Q . BusyCoq BB6PairSound.v
+coqc -q -Q . BusyCoq BB6PairTrace01.v
+File "./BB6PairTrace01.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+Axioms:
+PArray.set : forall A : Type, array A -> int -> A -> array A
+PArray.make : forall A : Type, int -> A -> array A
+lsr : int -> int -> int
+lsl : int -> int -> int
+land : int -> int -> int
+int : Set
+PArray.get : forall A : Type, array A -> int -> A
+eqb : int -> int -> bool
+PArray.array : Type -> Type
+add : int -> int -> int
+coqc -q -Q . BusyCoq BB6PairTrace02.v
+File "./BB6PairTrace02.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace03.v
+File "./BB6PairTrace03.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace04.v
+File "./BB6PairTrace04.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace05.v
+File "./BB6PairTrace05.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace06.v
+File "./BB6PairTrace06.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace07.v
+coqc -q -Q . BusyCoq BB6PairTrace08.v
+File "./BB6PairTrace07.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./BB6PairTrace08.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace09.v
+File "./BB6PairTrace09.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace10.v
+File "./BB6PairTrace10.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace11.v
+coqc -q -Q . BusyCoq BB6PairTrace12.v
+File "./BB6PairTrace11.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./BB6PairTrace12.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace13.v
+coqc -q -Q . BusyCoq BB6PairTrace14.v
+File "./BB6PairTrace14.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./BB6PairTrace13.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace15.v
+coqc -q -Q . BusyCoq BB6PairTrace16.v
+File "./BB6PairTrace16.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./BB6PairTrace15.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace17.v
+File "./BB6PairTrace17.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace18.v
+File "./BB6PairTrace18.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace19.v
+File "./BB6PairTrace19.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace20.v
+File "./BB6PairTrace20.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace21.v
+File "./BB6PairTrace21.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace22.v
+File "./BB6PairTrace22.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace23.v
+File "./BB6PairTrace23.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace24.v
+File "./BB6PairTrace24.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace25.v
+File "./BB6PairTrace25.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace26.v
+File "./BB6PairTrace26.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace27.v
+coqc -q -Q . BusyCoq BB6PairTrace28.v
+File "./BB6PairTrace27.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./BB6PairTrace28.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace29.v
+File "./BB6PairTrace29.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace30.v
+File "./BB6PairTrace30.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairTrace31.v
+coqc -q -Q . BusyCoq BB6PairTrace32.v
+File "./BB6PairTrace32.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./BB6PairTrace31.v", line 51, characters 0-64:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Nat.of_num_uint. [abstract-large-number,numbers,default]
+coqc -q -Q . BusyCoq BB6PairEnds.v
+coqc -q -Q . BusyCoq BB6Pair.v
+Axioms:
+PArray.set : forall A : Type, array A -> PrimInt63.int -> A -> array A
+PArray.make : forall A : Type, PrimInt63.int -> A -> array A
+PrimInt63.lsr : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.lsl : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.land : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.int : Set
+PArray.get : forall A : Type, array A -> PrimInt63.int -> A
+PrimInt63.eqb : PrimInt63.int -> PrimInt63.int -> bool
+PArray.array : Type -> Type
+PrimInt63.add : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+Axioms:
+PArray.set : forall A : Type, array A -> PrimInt63.int -> A -> array A
+PArray.make : forall A : Type, PrimInt63.int -> A -> array A
+PrimInt63.lsr : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.lsl : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.land : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.int : Set
+PArray.get : forall A : Type, array A -> PrimInt63.int -> A
+PrimInt63.eqb : PrimInt63.int -> PrimInt63.int -> bool
+PArray.array : Type -> Type
+PrimInt63.add : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+coqc -q -Q . BusyCoq PairAudit.v
+Closed under the global context
+M81504.nonhalt
+     : ~ halts M81504.tm c0
+M92364.nonhalt
+     : ~ halts M92364.tm c0
+Closed under the global context
+Axioms:
+PArray.set : forall A : Type, array A -> PrimInt63.int -> A -> array A
+PArray.make : forall A : Type, PrimInt63.int -> A -> array A
+PrimInt63.lsr : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.lsl : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.land : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.int : Set
+PArray.get : forall A : Type, array A -> PrimInt63.int -> A
+PrimInt63.eqb : PrimInt63.int -> PrimInt63.int -> bool
+PArray.array : Type -> Type
+PrimInt63.add : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+Axioms:
+PArray.set : forall A : Type, array A -> PrimInt63.int -> A -> array A
+PArray.make : forall A : Type, PrimInt63.int -> A -> array A
+PrimInt63.lsr : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.lsl : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.land : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.int : Set
+PArray.get : forall A : Type, array A -> PrimInt63.int -> A
+PrimInt63.eqb : PrimInt63.int -> PrimInt63.int -> bool
+PArray.array : Type -> Type
+PrimInt63.add : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PASS. Compiled both blank-tape theorems and the statement audit. No separate coqchk pass requested.
+real 2723.49
+user 4425.32
+sys 55.59
+           619593728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             5803803  page reclaims
+              140521  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  17  messages sent
+               17292  messages received
+                 113  signals received
+               20773  voluntary context switches
+             4021885  involuntary context switches
+            55667181  instructions retired
+            39116892  cycles elapsed
+             1474896  peak memory footprint

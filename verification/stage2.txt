@@ -1,0 +1,26 @@
+solved231
+     : required code231
+solved254
+     : required code254
+old_size
+     : Datatypes.length final_holdouts = 453
+new_size
+     : Datatypes.length after_pair = 451
+other_three
+     : filter keep stage3_increment = stage3_increment
+from_stage2
+     : (IncrementDecided -> FinalCorrect) ->
+       IncrementDecided -> Correct after_pair
+Closed under the global context
+Axioms:
+PArray.set :
+  forall A : Type, PArray.array A -> PrimInt63.int -> A -> PArray.array A
+PArray.make : forall A : Type, PrimInt63.int -> A -> PArray.array A
+PrimInt63.lsr : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.lsl : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.land : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.int : Set
+PArray.get : forall A : Type, PArray.array A -> PrimInt63.int -> A
+PrimInt63.eqb : PrimInt63.int -> PrimInt63.int -> bool
+PArray.array : Type -> Type
+PrimInt63.add : PrimInt63.int -> PrimInt63.int -> PrimInt63.int

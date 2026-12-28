@@ -9,7 +9,7 @@ Both machines run forever from the all-zero tape in state A. These are two separ
 
 **Verification status**
 
-Rocq compiled both proofs and the statement audit. The separate `coqchk` pass and fresh rebuild are in progress. This is an independent contribution awaiting community review.
+Both non-halting proofs and the audit passed a clean build with Coq 8.20.1. The separate `coqchk` pass is in progress.
 
 [Identifier checks](verification/identifiers.md) · [Final Rocq theorems](proof/BB6Pair.v) · [Proof explained](ARGUMENT.md) · [Independent statement audit](audit/PairAudit.v) · [Verification record](verification/README.md)
 
@@ -29,6 +29,8 @@ The long calculation proves that both blank tapes get there. The short argument 
 ![The 50 visits with one initial reserve cell. The same 122 bits return with 25 new bits behind them.](verification/return.svg)
 
 ## What this clears in the search
+
+Both machines occur in [BusyCoq’s 28 December Stage 2 list](https://github.com/ccz181078/busycoq/blob/33eb6d91770f5379bb484701a3c634a0dd67cda8/verify/BB6Holdouts.v#L231-L254), at positions **224 and 247** counting from one. [PairStage2.v](audit/PairStage2.v) checks the exact entries, removes them and proves that **451** subtree obligations suffice in place of **453** under the same three separate decision premises. [See the precise scope and replay instructions](verification/stage2.md). This is a reduction of that specific snapshot. The upstream list has its own update process.
 
 The [optional integration proof](audit/PairRoots.v) establishes BusyCoq’s exact `subtree_known` condition for both tables. Any added instruction would have to be reached before it could change the run. The two non-halting theorems rule out such a first visit. The condition therefore holds for the entire subtree of each machine.
 
