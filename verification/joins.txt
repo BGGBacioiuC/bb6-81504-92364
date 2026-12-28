@@ -1,0 +1,4 @@
+Visit 1,000 after 1,280,784 transitions matches the first input.
+All 31 internal joins agree. The 32 sections encode 5,599,999,000 visits.
+The last output begins with 8 ones and then the 122-bit word.
+This checks the joins only. Use Rocq to verify the sections themselves.

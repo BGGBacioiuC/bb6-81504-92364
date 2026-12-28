@@ -1,0 +1,12 @@
+Axioms:
+PArray.set :
+  forall A : Type, PArray.array A -> PrimInt63.int -> A -> PArray.array A
+PArray.make : forall A : Type, PrimInt63.int -> A -> PArray.array A
+PrimInt63.lsr : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.lsl : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.land : PrimInt63.int -> PrimInt63.int -> PrimInt63.int
+PrimInt63.int : Set
+PArray.get : forall A : Type, PArray.array A -> PrimInt63.int -> A
+PrimInt63.eqb : PrimInt63.int -> PrimInt63.int -> bool
+PArray.array : Type -> Type
+PrimInt63.add : PrimInt63.int -> PrimInt63.int -> PrimInt63.int

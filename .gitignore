@@ -1,0 +1,10 @@
+/replay
+.DS_Store
+__pycache__/
+*.pyc
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+.coq-native/

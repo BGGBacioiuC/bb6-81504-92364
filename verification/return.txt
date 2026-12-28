@@ -1,0 +1,6 @@
+All 12 reflected instructions agree.
+PASS. For every b >= 0 and every unknown continuation X
+  (1 + b) ones, A on KEY X
+  -> (26 + b) ones, A on KEY ADDED X
+50 visits in 18933 + 100*b raw steps. Minimum implicit reserve 0 + b.
+This checks the return only. Reaching it from blank is a separate calculation.

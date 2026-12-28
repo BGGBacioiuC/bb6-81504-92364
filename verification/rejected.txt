@@ -1,0 +1,10 @@
+From BusyCoq Require Import Individual62 BB6PairEngine.
+From Coq Require Import List.
+Import ListNotations Tiles Evidence. Close Scope sym.
+Theorem wrong : segment 0 0 [white] [make_block (repeat S0 width)] = true.
+Proof. native_cast_no_check (eq_refl true). Qed.
+
+File "./FalseBoundary.v", line 5, characters 44-48:
+Error:
+The term "eq_refl" has type "true = true" while it is expected to have type
+ "segment 0 0 [white] [make_block (repeat 0%sym width)] = true".
