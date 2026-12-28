@@ -8,6 +8,14 @@ When D heads back into `N` ones, it crosses those ones, writes one more, takes a
 
 For #231, read the picture from right to left and replace A with C at this boundary. The proof uses this orientation internally.
 
+## Finding a candidate
+
+A repeated patch of tape only helps if it contains everything the machine needed to read. [The small search](tools/find_return.py) starts at each stored boundary. It measures how far into the input the head went, the minimum number of reserve cells needed and the net change in reserve. The sweep rule is specific to these machines.
+
+Suppose the run used the first `h` bits of the word. At a new visit we require the head to be at or to the left of its original location in #254's orientation, all `h` bits to agree with the original input, and the reserve to have grown or stayed the same. The intervening output bits become part of the next unknown continuation. Nothing farther away needs to be remembered.
+
+The saved boundaries were chosen after the original discovery. The small search reconstructs the candidate at the last boundary without being supplied the period or the strings below. The other boundaries do not match within its 128-visit limit. This finite search cannot establish an earliest occurrence.
+
 ## The finite word that closes the argument
 
 Read these strings from the edge of the reserve into the irregular word.
@@ -31,6 +39,8 @@ There are 122 bits in `K` and 25 in `P`. Each return puts another copy of `P` be
 ![The 122 bits return after 50 visits. The reserve grows from 1 to 26, with 25 additional bits after K.](verification/return.svg)
 
 The small [Python checker](tools/return.py) simulates all individual transitions inside the explicit word and accounts for the uniform sweeps separately. It stops with an error on any attempted read past the supplied bits. At this phase, supplying only the first 121 bits makes it reject. The checker counts `18,933 + 100b` raw steps for the return. The Rocq theorem uses positive progress and has no timing assumption.
+
+In fixed tape coordinates the head ends 25 cells to the left of where it began for #254, or 25 cells to the right for #231. The new `P` sits exactly between the restored `K` and the old continuation. [The raw-step tests](tools/test_return.py) check this layout for five successive returns on each table at four starting reserves. Each new return treats all the earlier copies of `P` as part of the unknown tape.
 
 ## The proof inside Rocq
 

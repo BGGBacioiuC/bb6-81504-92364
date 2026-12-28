@@ -10,8 +10,11 @@ import re
 import runpy
 
 ROOT = Path(__file__).resolve().parents[1]
-CHECKER = runpy.run_path(str(ROOT / "tools" / "return.py"))
-check = CHECKER["check"]
+
+
+def check(ok, reason):
+    if not ok:
+        raise ValueError(reason)
 
 
 def decode(text, name):
@@ -40,7 +43,7 @@ def sections():
 
 def warmup(word):
     # Reproduce #254's first 1,000 visits using one raw transition at a time.
-    rows = CHECKER["M254"].split("_")
+    rows = runpy.run_path(str(ROOT / "tools" / "return.py"))["M254"].split("_")
     ones = set()
     q, head, v, steps = "A", 0, 0, 0
     while v < 1000 or head in ones:
@@ -72,7 +75,8 @@ def main():
     data = list(sections())
     steps = warmup(data[0][1])
     last = data[-1][-1]
-    check(last.lstrip("1").startswith(CHECKER["KEY"]), "different return word")
+    key = runpy.run_path(str(ROOT / "tools" / "return.py"))["KEY"]
+    check(last.lstrip("1").startswith(key), "different return word")
     if args.for_replay:
         for _, _, visit, word in data:
             print(visit, word.lstrip("1"))

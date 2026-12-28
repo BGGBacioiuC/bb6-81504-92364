@@ -53,11 +53,16 @@ Each replay uses `native_cast_no_check` to defer conversion to the kernel at `Qe
 
 ## Check the idea without installing Coq
 
-Python 3 verifies the 50-visit return from 122 known bits. It aborts on an attempted read into unknown tape.
+Start with `python3 tools/find_return.py`. It searches the 33 stored boundaries for a repeat within 128 visits. The program finds the period, word length and growth without being given those answers. See [the search output](verification/discovery.txt).
+
+The following Python checks examine the local rewrite in detail. The first stops on any attempted read past the supplied 122 bits.
 
 ```sh
 python3 tools/return.py --verbose
+python3 tools/test_return.py -v
 ```
+
+The second command runs both tables one raw step at a time for five consecutive returns at four starting reserves. It checks every head position against the unknown part of the tape, then checks the exact output cells. These examples are a short regression test. Rocq proves the arbitrary-tail statement.
 
 To inspect the 51 rows, including the initial configuration, run `python3 tools/return.py --csv`. Run `node tools/figure.js` to recreate the figure from those data.
 
